@@ -1,0 +1,92 @@
+{
+  "scope": "Text-only recorded model provenance; no media, embeddings, or weights",
+  "code": {
+    "FaceFusion": {
+      "revision": "decc6c9d8f8e014878624452c6e8fe208726b4ec"
+    },
+    "LivePortrait": {
+      "revision": "9b294b3d0536135442ea73cb01e6cb3ca7029dd3"
+    },
+    "IC-Light": {
+      "revision": "bcf3f29ca85be8a4686215f477b546f5030be8b7"
+    }
+  },
+  "models": {
+    "head_pose": {
+      "repository": "KlingTeam/LivePortrait",
+      "revision": "82a4fa6735ca58432b6ce39301b4b9ee066dea47",
+      "weights": [
+        {
+          "file": "liveportrait/base_models/appearance_feature_extractor.pth",
+          "bytes": 3387959,
+          "sha256": "5279bb8654293dbdf327030b397f107237dd9212fb11dd75b83dfb635211ceb5"
+        },
+        {
+          "file": "liveportrait/base_models/motion_extractor.pth",
+          "bytes": 112545506,
+          "sha256": "251e6a94ad667a1d0c69526d292677165110ef7f0cf0f6d199f0e414e8aa0ca5"
+        },
+        {
+          "file": "liveportrait/base_models/warping_module.pth",
+          "bytes": 182180086,
+          "sha256": "2f61a6f265fe344f14132364859a78bdbbc2068577170693da57fb96d636e282"
+        },
+        {
+          "file": "liveportrait/base_models/spade_generator.pth",
+          "bytes": 221813590,
+          "sha256": "4780afc7909a9f84e24c01d73b31a555ef651521a1fe3b2429bd04534d992aee"
+        },
+        {
+          "file": "liveportrait/retargeting_models/stitching_retargeting_module.pth",
+          "bytes": 2393098,
+          "sha256": "3652d5a3f95099141a56986aaddec92fadf0a73c87a20fac9a2c07c32b28b611"
+        }
+      ]
+    },
+    "head_relight": {
+      "base": {
+        "repository": "stablediffusionapi/realistic-vision-v51",
+        "revision": "19e3643d7d963c156d01537188ec08f0b79a514a"
+      },
+      "relighter": {
+        "repository": "lllyasviel/ic-light",
+        "revision": "9cad1878695f546a7fb9eaca14e2a89131ba5ffe"
+      },
+      "files": [
+        "realistic-vision-v51\\unet\\config.json",
+        "realistic-vision-v51\\unet\\diffusion_pytorch_model.safetensors",
+        "realistic-vision-v51\\vae\\config.json",
+        "realistic-vision-v51\\vae\\diffusion_pytorch_model.safetensors",
+        "realistic-vision-v51\\text_encoder\\config.json",
+        "realistic-vision-v51\\text_encoder\\model.safetensors",
+        "realistic-vision-v51\\tokenizer\\merges.txt",
+        "realistic-vision-v51\\tokenizer\\special_tokens_map.json",
+        "realistic-vision-v51\\tokenizer\\tokenizer_config.json",
+        "realistic-vision-v51\\tokenizer\\vocab.json",
+        "iclight_sd15_fc.safetensors"
+      ]
+    },
+    "head_relight_checksums": [
+      {
+        "file": "iclight_sd15_fc.safetensors",
+        "bytes": 1719148312,
+        "sha256": "a033fbaaa2f3f7859fa6a4477ee63ebbf9c116bf3569d5811856d2807f3468cd"
+      },
+      {
+        "file": "realistic-vision-v51\\text_encoder\\model.safetensors",
+        "bytes": 246144152,
+        "sha256": "9706025d0e3053a3cdcc7e6cfa495c5ad951267a29ad08644aadb684ae217e7e"
+      },
+      {
+        "file": "realistic-vision-v51\\unet\\diffusion_pytorch_model.safetensors",
+        "bytes": 1719125304,
+        "sha256": "c150f632d0c2338a50224504fa238f716cf50fb680897b0330563d2ff7bbf0e7"
+      },
+      {
+        "file": "realistic-vision-v51\\vae\\diffusion_pytorch_model.safetensors",
+        "bytes": 167335342,
+        "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+      }
+    ]
+  }
+}

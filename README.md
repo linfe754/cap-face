@@ -3,14 +3,26 @@
 **Delegating the Code, Owning the Decisions.**
 
 I used Codex to build a local video face-replacement pipeline without manually
-writing or running code. My data science and engineering experience informed
-the problem framing, experiments, evaluation, and decisions about what to
-refine, reject, or stop. Codex proposed technical solutions, implemented them,
-and ran the processing.
+writing or running code. Codex proposed technical solutions, implemented them,
+and ran the processing. I drew on my data science and engineering experience
+to frame the problem, evaluate results, and decide what to refine, reject, or stop.
+
+**Less manual coding. Continued need for judgment.**
+
+For me, vibe coding reduced the need to type code and made unfamiliar tools
+easier to explore. It did not remove the work of understanding the problem,
+questioning the outputs, or making engineering decisions.
+
+My purpose was to explore what this way of working could enable for someone
+with my background. My takeaway is that AI-assisted coding can extend a
+person's capabilities, but outcomes still depend on the knowledge and judgment
+they bring to directing and evaluating the work. This project records my
+experience; it does not establish what someone with a different background
+could or could not achieve.
 
 The goal was to replace Captain America's face with mine in a selected movie
-scene. The project explored how much of building a solution lies in defining
-the problem and judging the result, alongside writing the code.
+scene. The project became an exercise in problem-solving through conversation,
+experimentation, and visual review.
 
 **Code and documentation only:** no input footage, photographs, generated
 media, face embeddings, or model weights are published.
